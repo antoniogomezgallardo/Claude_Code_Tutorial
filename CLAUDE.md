@@ -40,7 +40,7 @@ Claude_Code_Tutorial/
 3. ⏸️ Edición y manipulación de archivos
 4. ⏸️ Control de versiones con Git
 5. ⏸️ Automatización con comandos Bash
-6. ⏸️ Gestión de proyectos complejos
+6. ⏸️ Gestión de proyectos complejos (incluye subagentes y Task tool)
 7. ⏸️ Debugging y resolución de problemas
 8. ⏸️ Integración con herramientas de desarrollo
 9. ⏸️ Técnicas avanzadas: refactoring y optimización
