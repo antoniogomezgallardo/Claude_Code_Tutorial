@@ -6,8 +6,8 @@
 Convertirse en un profesional utilizando Claude Code mediante un plan estructurado de 10 módulos.
 
 ### 📋 Estado del Proyecto
-- **Módulo actual**: Preparando Módulo 2
-- **Módulos completados**: 1/10
+- **Módulo actual**: Preparando Módulo 3
+- **Módulos completados**: 2/10
 - **Archivos de documentación**: Crear para cada módulo completado
 
 ### 📝 Instrucciones para Claude
@@ -27,17 +27,22 @@ Claude_Code_Tutorial/
 ├── README.md (descripción general)
 ├── CLAUDE.md (este archivo - configuración persistente)
 ├── claude-code-learning-plan.csv (para ClickUp)
-├── modulo1-documentacion.md ✅ (completado)
-├── modulo1-notas.md ✅ (completado)
-├── modulo2-documentacion.md (pendiente)
+├── ejemplos/
+│   ├── javascript/ (app.js, utils.js)
+│   ├── python/ (main.py)
+│   └── css/ (styles.css)
+├── modulo1-documentacion.md ✅
+├── modulo1-notas.md ✅
+├── modulo2-documentacion.md ✅
+├── modulo2-notas.md ✅
 ├── modulo3-documentacion.md (pendiente)
 └── ... (resto de módulos)
 ```
 
 ### 📊 Plan de Módulos
 1. ✅ Configuración inicial y conceptos básicos 
-2. ⏳ Herramientas de navegación y búsqueda de código
-3. ⏸️ Edición y manipulación de archivos
+2. ✅ Herramientas de navegación y búsqueda de código
+3. ⏳ Edición y manipulación de archivos
 4. ⏸️ Control de versiones con Git
 5. ⏸️ Automatización con comandos Bash
 6. ⏸️ Gestión de proyectos complejos (incluye subagentes y Task tool)
@@ -51,7 +56,15 @@ Claude_Code_Tutorial/
 - **ClickUp**: Para seguimiento de tareas (importar CSV)
 - **Claude Code**: CLI principal para desarrollo
 
+### 🏆 Logros recientes del Módulo 2
+- Dominado herramientas Glob y Grep
+- Creada sección crucial clarificando diferencias Glob vs Grep
+- Practicado 15+ patrones de búsqueda
+- Creados ejemplos con JavaScript, Python y CSS
+- Aprendido origen histórico de GREP (Global Regular Expression Print) y GLOB
+
 ### 💡 Notas importantes
 - Usuario prefiere documentación detallada para cada módulo
 - Crear archivos de referencia permanente
 - Mantener estructura consistente en documentación
+- Aclarar conceptos confusos con secciones específicas
